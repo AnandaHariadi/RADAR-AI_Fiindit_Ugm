@@ -1,0 +1,29 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-disaster",
+      "description": "Satellite view of a coastal area",
+      "imageUrl": "https://picsum.photos/seed/radar-hero/1200/600",
+      "imageHint": "satellite disaster"
+    },
+    {
+      "id": "damage-1",
+      "description": "Minor building damage",
+      "imageUrl": "https://picsum.photos/seed/damage1/400/300",
+      "imageHint": "broken building"
+    },
+    {
+      "id": "damage-2",
+      "description": "Major structural damage",
+      "imageUrl": "https://picsum.photos/seed/damage2/400/300",
+      "imageHint": "collapsed house"
+    },
+    {
+      "id": "citizen-photo",
+      "description": "Citizen reporting damage",
+      "imageUrl": "https://picsum.photos/seed/citizen/400/300",
+      "imageHint": "street rubble"
+    }
+  ]
+}
